@@ -19,7 +19,7 @@
 
 ## 👋 Sobre mí
 
-Soy analista de datos junior con enfoque en **Business Intelligence** y análisis exploratorio. Me apasiona encontrar patrones ocultos en los datos y traducirlos en insights que realmente sirvan para tomar decisiones.
+Soy analista de datos y procesos con enfoque en **Business Intelligence** y análisis exploratorio. Me apasiona encontrar patrones ocultos en los datos y traducirlos en insights que realmente sirvan para tomar decisiones.
 
 Trabajo con conjuntos de datos reales — desde mortalidad por COVID-19 hasta comportamiento de clientes bancarios — y me especializo en construir visualizaciones claras que cuenten una historia.
 

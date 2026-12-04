@@ -26,7 +26,7 @@ Trabajo con conjuntos de datos reales — desde mortalidad por COVID-19 hasta co
 ```python
 perfil = {
     "nombre":    "Andrés Cordero",
-    "rol":       "Data Analyst Jr · BI",
+    "rol":       "Data Analyst and Process · BI",
     "ubicacion": "Barranquilla, Colombia 🇨🇴",
     "stack":     ["Python", "SQL", "Power BI", "Excel"],
     "enfoque":   "Datos → Insights → Decisiones",
